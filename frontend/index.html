@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Intelligent Registration System</title>
+
+    
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="form-card">
+            <h2>Registration Form</h2>
+            <p class="subtitle">Create your account</p>
+
+            <div id="formMessage" class="form-message"></div>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" />
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" />
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" />
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="text" id="phone" name="phone" placeholder="+91XXXXXXXXXX" />
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="1" />
+                </div>
+
+                <div class="form-group">
+                    <label>Gender *</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="gender" value="Male"> Male</label>
+                        <label><input type="checkbox" name="gender" value="Female"> Female</label>
+                        <label><input type="checkbox" name="gender" value="Other"> Other</label>
+                    </div>
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <select id="country" name="country">
+                        <option value="">Select Country</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="state">State</label>
+                    <select id="state" name="state" disabled>
+                        <option value="">Select State</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <select id="city" name="city" disabled>
+                        <option value="">Select City</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" name="password" />
+                    <div id="passwordStrength" class="password-strength"></div>
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" />
+                    <small class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="terms" />
+                        I agree to the Terms & Conditions *
+                    </label>
+                    <small class="error-text"></small>
+                </div>
+
+                
+                <button type="submit" id="submitBtn" disabled>
+                    Register
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
